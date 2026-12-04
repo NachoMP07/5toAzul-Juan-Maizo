@@ -144,4 +144,6 @@ void loop() {
 
 https://www.tinkercad.com/things/kV3g5ERUySe/editel?returnTo=%2Fchallenges%2F92ocMLjbUa3-toad-ally-robotic-challenge&sharecode=TgMguRqOH_E0B3EiCcPdt4zcuxjenjKlFEzHxKq4lyg
 
-
+metas 
+repasar
+aprender
